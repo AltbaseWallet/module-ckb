@@ -1,0 +1,27 @@
+{
+  "schemaVersion": 1,
+  "abiVersion": 1,
+  "id": "ckb",
+  "name": "Nervos",
+  "ticker": "CKB",
+  "version": "0.1.9",
+  "kind": "cell",
+  "networkId": "ckb-mainnet",
+  "decimals": 8,
+  "capabilities": [],
+  "runtime": {
+    "type": "legacy"
+  },
+  "nativeRoute": "ckb-lumos",
+  "coin": {
+    "id": "ckb",
+    "name": "Nervos",
+    "ticker": "CKB",
+    "explorerUrl": "https://explorer.nervos.org",
+    "networkId": "ckb-mainnet",
+    "supportsMemo": false,
+    "satsPerCoin": 100000000,
+    "walletEngine": "ckb-cell"
+  },
+  "icon": "icon.svg"
+}
